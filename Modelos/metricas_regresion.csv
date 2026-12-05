@@ -1,0 +1,4 @@
+,MAE,RMSE,R2
+Linear Regression,12.06,16.582,0.766
+Decision Tree Regressor,17.808,23.659,0.524
+Random Forest Regressor,13.347,18.162,0.719

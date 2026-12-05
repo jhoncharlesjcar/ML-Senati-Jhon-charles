@@ -1,0 +1,4 @@
+,Accuracy,Precision,Recall,F1
+Logistic Regression,0.766,0.702,0.439,0.54
+Decision Tree Classifier,0.741,0.634,0.408,0.497
+Random Forest Classifier,0.752,0.668,0.416,0.513
